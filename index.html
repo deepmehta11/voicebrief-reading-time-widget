@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Embed VoiceBrief's free, private reading-time calculator on a library, course, publishing, or study-skills page."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src https://voicebrief.io; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'self'"
+    />
+    <title>VoiceBrief Reading Time Widget</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        color: #1d1d1f;
+        background: #f5f5f7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      main {
+        width: min(760px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0;
+      }
+      header {
+        margin-bottom: 28px;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 6vw, 3.5rem);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+      }
+      header p {
+        max-width: 640px;
+        margin: 18px 0 0;
+        color: #6e6e73;
+        font-size: 1.05rem;
+        line-height: 1.65;
+      }
+      .demo {
+        padding: 18px;
+        border: 1px solid #d2d2d7;
+        border-radius: 24px;
+        background: #fff;
+        box-shadow: 0 16px 50px rgb(0 0 0 / 7%);
+      }
+      .details {
+        margin-top: 24px;
+        padding: 24px;
+        border-radius: 20px;
+        background: #fff;
+      }
+      .details h2 {
+        margin: 0;
+        font-size: 1.25rem;
+      }
+      .details p {
+        margin: 12px 0 0;
+        color: #6e6e73;
+        line-height: 1.65;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+      }
+      a {
+        color: #0066cc;
+      }
+      .links a {
+        padding: 10px 14px;
+        border: 1px solid #d2d2d7;
+        border-radius: 999px;
+        background: #fff;
+        text-decoration: none;
+      }
+      .links a:hover,
+      .links a:focus-visible {
+        border-color: #0071e3;
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Reading Time Widget</h1>
+        <p>
+          A free, private calculator for one assigned reading. Pasted text stays
+          in the browser, and the widget uses no cookies, analytics, or account.
+        </p>
+      </header>
+
+      <section class="demo" aria-label="Live reading-time widget">
+        <voicebrief-reading-time></voicebrief-reading-time>
+        <script
+          async
+          src="https://voicebrief.io/widgets/reading-time-calculator-v1.js"
+        ></script>
+        <noscript>
+          <a href="https://voicebrief.io/tools/reading-time-calculator">
+            Open the Reading Time Calculator by VoiceBrief
+          </a>
+        </noscript>
+      </section>
+
+      <section class="details">
+        <h2>Use it on your own page</h2>
+        <p>
+          The versioned embed is designed for libraries, course sites,
+          publishers, and study-skills resources. Installation and privacy
+          details are documented in this repository.
+        </p>
+        <nav class="links" aria-label="VoiceBrief resources">
+          <a href="https://voicebrief.io/tools/reading-time-calculator">
+            Full calculator
+          </a>
+          <a href="https://voicebrief.io/pdf-to-mp3">
+            PDF audio and MP3
+          </a>
+          <a href="https://voicebrief.io/product-facts">
+            Product facts
+          </a>
+        </nav>
+      </section>
+    </main>
+  </body>
+</html>
